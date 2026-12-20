@@ -24,6 +24,41 @@ To write a Python program to calculate **Add, Sub & Division** using **Multiple 
    - Display the results of the three operations.
 
 ## 💻 Program 
-Add code here
-## Output Example
+class Addition:
+    def add(self, a, b):
+        return a + b
 
+
+class Subtraction:
+    def subtract(self, a, b):
+        return a - b
+
+
+class Division:
+    def divide(self, a, b):
+        if b == 0:
+            return "Error: Division by zero is not allowed."
+        return a / b
+
+
+class Calculator(Addition, Subtraction, Division):
+    pass
+
+
+calc = Calculator()
+x = float(input("Enter first number: "))
+y = float(input("Enter second number: "))
+
+print("Addition:", calc.add(x, y))
+print("Subtraction:", calc.subtract(x, y))
+print("Division:", calc.divide(x, y))
+
+## Output Example
+Enter first number: 20
+Enter second number: 4
+Addition: 24.0
+Subtraction: 16.0
+Division: 5.0
+
+## Result
+The Calculator class inherits from Addition, Subtraction, and Division using multiple inheritance, allowing a single Calculator object to compute addition (24.0), subtraction (16.0), and division (5.0) for 20 and 4.
