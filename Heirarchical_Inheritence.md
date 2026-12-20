@@ -36,7 +36,7 @@ class Person:
         self.name = input("Enter name: ")
         self.age = int(input("Enter age: "))
 
-    def display_person_details(self):
+   def display_person_details(self):
         print(f"Name: {self.name}")
         print(f"Age: {self.age}")
 
